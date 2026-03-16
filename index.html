@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails by Artist</title>
+    <style>
+        :root {
+            --rose: #fce4ec;
+            --gold: #d4af37;
+            --dark: #2d2d2d;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #fff;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .container { padding: 20px; max-width: 800px; margin: auto; }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+        .btn-ws {
+            display: inline-block;
+            background: #25d366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .price-list {
+            background: var(--rose);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Uñas de Ensueño</h1>
+        <p>Arte y detalle en cada pincelada</p>
+        <a href="https://wa.me/" class="btn-ws">Reserva tu cita 💖</a>
+    </header>
+
+    <div class="container">
+        <h2>Mis Diseños</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=60" alt="Nails">
+            <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=400&q=60" alt="Nails">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=60" alt="Nails">
+        </div>
+
+        <div class="price-list">
+            <h3>Servicios Populares</h3>
+            <p>✨ Esmaltado Semipermanente: $200</p>
+            <p>💎 Uñas de Gel: $XX</p>
+            <p>🎨 Nail Art Personalizado: desde $XX</p>
+        </div>
+    </div>
+
+</body>
+</html>
